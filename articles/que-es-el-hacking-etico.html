@@ -30,9 +30,25 @@
             background-image: radial-gradient(circle at 50% 50%, rgba(0, 255, 0, 0.1) 0%, rgba(0, 255, 255, 0.05) 25%, rgba(0, 0, 0, 0) 50%);
         }
     </style>
+    <link rel="stylesheet" href="../styles/site.css">
 </head>
-<body class="bg-gray-900 text-white min-h-screen flex flex-col">
+<body class="site-page bg-gray-900 text-white min-h-screen flex flex-col">
 
+    <nav class="site-nav" aria-label="Navegación principal">
+        <div class="site-nav-inner">
+            <a href="../index.html" class="site-brand" aria-label="TheHackingHat, inicio">
+                <span class="site-brand-mark" aria-hidden="true">TH</span>
+                <span>TheHackingHat</span>
+            </a>
+            <div class="site-nav-links">
+                <a href="../index.html">Inicio</a>
+                <a href="../articles.html" aria-current="page">Artículos</a>
+                <a href="../team.html">Equipo</a>
+                <a href="../changelog.html">Novedades</a>
+                <a class="site-nav-cta" href="introduccion.html">Empieza aquí</a>
+            </div>
+        </div>
+    </nav>
 
     <main class="flex-grow container mx-auto px-4 py-12">
         <article class="max-w-4xl mx-auto">

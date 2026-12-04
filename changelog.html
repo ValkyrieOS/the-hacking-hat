@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Changelog - TheHackingHat.org</title>
+    <title>Novedades - TheHackingHat.org</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -39,15 +39,31 @@
             transform: translateY(-5px) scale(1.02);
         }
     </style>
+    <link rel="stylesheet" href="styles/site.css">
 </head>
-<body class="bg-gray-900 text-white min-h-screen flex flex-col">
+<body class="site-page bg-gray-900 text-white min-h-screen flex flex-col">
 
+    <nav class="site-nav" aria-label="Navegación principal">
+        <div class="site-nav-inner">
+            <a href="index.html" class="site-brand" aria-label="TheHackingHat, inicio">
+                <span class="site-brand-mark" aria-hidden="true">TH</span>
+                <span>TheHackingHat</span>
+            </a>
+            <div class="site-nav-links">
+                <a href="index.html">Inicio</a>
+                <a href="articles.html">Artículos</a>
+                <a href="team.html">Equipo</a>
+                <a href="changelog.html" aria-current="page">Novedades</a>
+                <a class="site-nav-cta" href="articles/introduccion.html">Empieza aquí</a>
+            </div>
+        </div>
+    </nav>
 
     <main class="flex-grow container mx-auto px-4 py-16">
         <div class="relative mb-16">
             <div class="absolute inset-0 bg-gradient-to-b from-gray-800/30 to-transparent blur-xl"></div>
             <h1 class="text-6xl md:text-7xl font-bold mb-6 text-center tracking-tight leading-none relative">
-                <span class="gradient-text">Changelog</span>
+                <span class="gradient-text">Novedades</span>
             </h1>
             <p class="text-xl text-gray-300 text-center max-w-2xl mx-auto relative">
                 Seguimiento de actualizaciones y mejoras en TheHackingHat.org
